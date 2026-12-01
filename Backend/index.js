@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import { logMissingEnvBanner } from "./config/env.js";
 import pool from "./db.js";
 import documentRoutes from "./routes/document.js";
 import profileRoutes from "./routes/profile.js";
@@ -7,6 +8,8 @@ import authRoutes from "./routes/auth.js";
 import providerRoutes from "./routes/provider.js";
 import scholarshipRoutes from "./routes/scholarship.js";
 import institutionRoutes from "./routes/institution.js";
+
+logMissingEnvBanner();
 
 const app = express();
 app.use(cors());

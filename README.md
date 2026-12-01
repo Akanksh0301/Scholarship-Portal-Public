@@ -58,6 +58,8 @@ npm install
 
 ## Environment Configuration
 
+> **Important:** This public repository does not include any pre-configured database or media storage credentials. To run the complete application, you **must** set up and configure your own **PostgreSQL database** (such as a local PostgreSQL instance or your own [Neon](https://neon.tech/) project) and your own **Cloudinary** account credentials.
+
 Create a `Backend/.env` file by copying the template:
 
 ```bash
@@ -72,6 +74,8 @@ CLOUD_NAME=your_cloudinary_cloud_name
 API_KEY=your_cloudinary_api_key
 API_SECRET=your_cloudinary_api_secret
 ```
+
+If required environment variables are missing, the backend server will still start gracefully and log a clear configuration error explaining which variables need to be set in `Backend/.env`, while database and upload endpoints will report configuration errors until configured.
 
 > **Note:** Never commit `Backend/.env` or any file containing real credentials to version control.
 
