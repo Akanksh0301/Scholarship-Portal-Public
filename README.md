@@ -1,6 +1,6 @@
 # Scholarship Management System with AI-Based Dropout Prediction
 
-A full-stack scholarship management and student support portal featuring a React + Vite frontend, an Express + PostgreSQL backend API, and a Python Flask machine learning service for student dropout risk prediction.
+A full-stack web-based scholarship management system designed to simplify scholarship administration and student data management, with an integrated machine learning component for predicting student dropout risk. The system uses student data to estimate dropout risk levels and generate recommendations that can help identify students who may need additional support.
 
 ## Project Structure
 
