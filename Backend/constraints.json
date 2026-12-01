@@ -1,0 +1,34 @@
+[
+  {
+    "conname": "colleges_pkey",
+    "pg_get_constraintdef": "PRIMARY KEY (id)"
+  },
+  {
+    "conname": "unique_college_code",
+    "pg_get_constraintdef": "UNIQUE (code)"
+  },
+  {
+    "conname": "unique_email_domain",
+    "pg_get_constraintdef": "UNIQUE (email_domain)"
+  },
+  {
+    "conname": "unique_college_combo",
+    "pg_get_constraintdef": "UNIQUE (name, city, university)"
+  },
+  {
+    "conname": "college_admin_profiles_pkey",
+    "pg_get_constraintdef": "PRIMARY KEY (id)"
+  },
+  {
+    "conname": "college_admin_profiles_student_id_fkey",
+    "pg_get_constraintdef": "FOREIGN KEY (student_id) REFERENCES students(id) ON DELETE CASCADE"
+  },
+  {
+    "conname": "college_admin_profiles_college_id_fkey",
+    "pg_get_constraintdef": "FOREIGN KEY (college_id) REFERENCES colleges(id) ON DELETE CASCADE"
+  },
+  {
+    "conname": "unique_admin_profile",
+    "pg_get_constraintdef": "UNIQUE (student_id)"
+  }
+]

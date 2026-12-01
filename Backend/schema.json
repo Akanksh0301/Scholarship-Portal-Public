@@ -1,0 +1,407 @@
+[
+  {
+    "table_name": "current_education",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "qualification_level",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "stream",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "college_name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "year_of_study",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "status",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "result",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "percentage",
+    "data_type": "numeric"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "fees_paid",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "current_education",
+    "column_name": "created_at",
+    "data_type": "timestamp without time zone"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "doc_type",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "file_url",
+    "data_type": "text"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "uploaded_at",
+    "data_type": "timestamp without time zone"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "related_table",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "documents",
+    "column_name": "related_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "father_alive",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "father_name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "father_occupation",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "father_salaried",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "mother_alive",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "mother_name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "mother_occupation",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "family_details",
+    "column_name": "mother_salaried",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "income_details",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "income_details",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "income_details",
+    "column_name": "family_income",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "income_details",
+    "column_name": "income_certificate_number",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "past_education",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "past_education",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "past_education",
+    "column_name": "qualification_level",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "past_education",
+    "column_name": "school_name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "past_education",
+    "column_name": "percentage",
+    "data_type": "numeric"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "address_line",
+    "data_type": "text"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "city",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "state",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "postal_code",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_addresses",
+    "column_name": "country",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_contacts",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "provider_contacts",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "provider_contacts",
+    "column_name": "contact_name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_contacts",
+    "column_name": "designation",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_contacts",
+    "column_name": "email",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_contacts",
+    "column_name": "phone",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "organization_name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "organization_type",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "website_url",
+    "data_type": "text"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "registration_number",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "description",
+    "data_type": "text"
+  },
+  {
+    "table_name": "provider_profiles",
+    "column_name": "created_at",
+    "data_type": "timestamp without time zone"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "student_id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "dob",
+    "data_type": "date"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "age",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "gender",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "marital_status",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "address",
+    "data_type": "text"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "guardian_mobile",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "category",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "sub_category",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "domicile",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "domicile_certificate_number",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "is_salaried",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "disability_status",
+    "data_type": "boolean"
+  },
+  {
+    "table_name": "student_profiles",
+    "column_name": "created_at",
+    "data_type": "timestamp without time zone"
+  },
+  {
+    "table_name": "students",
+    "column_name": "id",
+    "data_type": "integer"
+  },
+  {
+    "table_name": "students",
+    "column_name": "name",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "students",
+    "column_name": "email",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "students",
+    "column_name": "phone",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "students",
+    "column_name": "role",
+    "data_type": "character varying"
+  },
+  {
+    "table_name": "students",
+    "column_name": "created_at",
+    "data_type": "timestamp without time zone"
+  },
+  {
+    "table_name": "students",
+    "column_name": "password",
+    "data_type": "text"
+  },
+  {
+    "table_name": "students",
+    "column_name": "onboarding_completed",
+    "data_type": "boolean"
+  }
+]
