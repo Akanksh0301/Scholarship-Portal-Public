@@ -1,4 +1,4 @@
-# Scholarship Portal
+# Scholarship Management System with AI-Based Dropout Prediction
 
 A full-stack scholarship management and student support portal featuring a React + Vite frontend, an Express + PostgreSQL backend API, and a Python Flask machine learning service for student dropout risk prediction.
 
